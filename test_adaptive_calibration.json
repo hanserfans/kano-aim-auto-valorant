@@ -1,0 +1,22 @@
+{
+  "base_factor": 0.62,
+  "current_factor": 0.8156899023814805,
+  "direction_factors": {
+    "right": 0.9798844899158201,
+    "left": 0.741611434925732,
+    "up": 0.8959474122850477,
+    "down": 0.9798844899158201
+  },
+  "distance_factors": {
+    "small": 0.632462,
+    "medium": 0.9798844899158201,
+    "large": 0.8959474122850477
+  },
+  "stats": {
+    "total_movements": 64,
+    "accurate_movements": 11,
+    "average_error": 48.340419537838144,
+    "recent_accuracy": 0.0
+  },
+  "timestamp": 1761894496.314964
+}
